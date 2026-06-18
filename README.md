@@ -132,7 +132,7 @@ A: Agree and agree. This was more for me to learn some coding and to have a litt
 - Deratiseur: Provided native compatible version (v1.2).
 - MacksimSl: Provided Russian translation.
 - Le Marquis (the d'Oghmatiques): Provided French translation.
-- <a href="http://www.spellholdstudios.net/">Spellhold Studios</a> team for hosting the mod (<a href="http://www.shsforums.net/topic/36038-the-sword-of-noober/">Forum</a>).
+- <a href="https://www.shsforums.net/">Spellhold Studios</a> team for hosting the mod.
 
 If you wish to translate the mod, have a suggestion, or should encounter any bugs, please report them to the maintainers at the <a href="http://www.shsforums.net/topic/36038-the-sword-of-noober/">mod forum</a>.</br>
 
